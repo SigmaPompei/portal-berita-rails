@@ -68,7 +68,7 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
-gem "sqlite3", "~> 2.1", group: :development
+gem "sqlite3", "~> 2.9", group: :development
 gem "pg", group: :production
 
 group :test do
